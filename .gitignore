@@ -1,0 +1,9 @@
+*.exe
+*.pdb
+launcher-settings.txt
+install-state.json
+previous-env.json
+*.log
+*.zip
+.env
+.env.*
